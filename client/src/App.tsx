@@ -140,7 +140,7 @@ function App() {
 
   // FETCH USERS FROM DATABASE
   async function fetchUsers() {
-    const response = await fetch('http://localhost:5000/api/users')
+    const response = await fetch('https://ptw-module-evdr.onrender.com/api/users')
 
     const data = await response.json()
 
@@ -169,7 +169,7 @@ function App() {
   // FETCH PERMITS FROM DATABASE
   async function fetchPermits() {
     try {
-      const response = await fetch('http://localhost:5000/api/permits')
+      const response = await fetch('https://ptw-module-evdr.onrender.com/api/permits')
 
       const data = await response.json()
 
@@ -213,7 +213,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/auth/login',
+        'https://ptw-module-evdr.onrender.com/api/auth/login',
         {
           method: 'POST',
           headers: {
@@ -283,7 +283,7 @@ function App() {
     }
 
     try {
-      const response = await fetch('http://localhost:5000/api/permits', {
+      const response = await fetch('https://ptw-module-evdr.onrender.com/api/permits', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -335,7 +335,7 @@ function App() {
   // UPDATE PERMIT STATUS - BACKEND DATABASE
 async function updatePermitStatus(id: string, status: PermitStatus) {
   const response = await fetch(
-    `http://localhost:5000/api/permits/${encodeURIComponent(id)}/status`,
+    `https://ptw-module-evdr.onrender.com/api/permits/${encodeURIComponent(id)}/status`,
     {
       method: 'PUT',
       headers: {
